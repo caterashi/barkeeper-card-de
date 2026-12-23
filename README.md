@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/caterashi/barkeeper-card-de/main/brand/icon.png" width="96" align="right" alt="">
+
 # Barkeeper Card (Deutsch)
 
 Eine Dashboard-Karte für Home Assistant und deine Hausbar. Du trägst ein, welche Flaschen du hast, und siehst, welche Cocktails du sofort mixen kannst, wo nur eine Zutat fehlt und was sich zu kaufen lohnt.
