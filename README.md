@@ -21,7 +21,8 @@ Eine Dashboard-Karte für Home Assistant und deine Hausbar. Du trägst ein, welc
 - Fehlende Zutaten kommen mit einem Tippen auf die Einkaufsliste
 - Deko verhindert nie einen Cocktail
 - Mengen für 1 bis 4 Drinks
-- Favoriten und Sterne
+- Schritt für Schritt mixen: ein großer Schritt nach dem anderen mit Menge und Timer fürs Shaken und Rühren; der Bildschirm bleibt an, wenn der Browser das erlaubt
+- Favoriten, Sterne und eigene Notizen
 - Eigene Rezepte aus einer JSON-Datei
 
 ## Installation
