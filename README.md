@@ -65,6 +65,7 @@ shopping_list: todo.shopping_list
 | `photos` | `true` | Fotos von images.unsplash.com laden. Mit `false` oder ohne Internet zeichnet die Karte das Glas selbst |
 | `title` | `Bar` | Überschrift |
 | `transparent` | `false` | Kein eigener Hintergrund, für Dashboards mit dunklem Hintergrundbild |
+| `unit` | `cl` | Mengen in `cl` oder `ml` anzeigen |
 | `height` | ganze Ansicht | CSS-Höhe, z. B. `700px` |
 
 ## Eigene Rezepte
